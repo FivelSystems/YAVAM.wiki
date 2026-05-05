@@ -17,3 +17,6 @@
 ### ⚙️ Reference
 - [⚙️ Settings Overview](Settings-Overview)
 - [❓ FAQ](FAQ)
+
+### ☕ Support YAVAM
+- [Buy me a coffee](https://buymeacoffee.com/fivelsystems)
