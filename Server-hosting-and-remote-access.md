@@ -23,5 +23,6 @@ YAVAM can run a web server that lets you manage your libraries from other device
 
 ### Desktop browser view 
 <img width="1024" height="768" alt="yavam-remote_web" src="https://github.com/user-attachments/assets/7d36c9d4-dba7-495e-969d-3a8c4d09baba" />
+
 ### Mobile browser view
 <img width="321" height="642" alt="yavam-remote_mobile" src="https://github.com/user-attachments/assets/20251459-751d-40bc-91e3-026425348707" />
