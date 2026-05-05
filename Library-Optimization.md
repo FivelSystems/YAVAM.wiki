@@ -4,7 +4,7 @@ This feature frees disk space by merging duplicate packages and removing outdate
 
 The optimization window has three steps:
 
-1. **Merge** – Shows a list of duplicate packages.
+1. **Merge** – Shows a list of duplicate packages, you can enable or disable it.
 2. **Versions** – Shows conflicting package versions. For each, you can choose:
     - **_Keep Latest (Disable)_** – Disables all older versions, keeps the newest active.
     - **_Keep Latest (DELETE)_** – Permanently deletes older versions.
