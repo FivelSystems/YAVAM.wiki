@@ -5,7 +5,7 @@
 - [⚡ Getting Started](Getting-Started)
 
 ### 🎮 Core Features
-- [🖱️ Handling Packages](Basics---Handling-Packages)
+- [🖱️ Handling Packages](Basics-Handling-Packages)
 - [⌨️ Hotkeys](Hotkeys)
 - [🌐 Remote Access](Server-Hosting-and-Remote-Access)
 - [🖥️ Run in Background](Run-in-Background)
