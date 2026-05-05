@@ -6,8 +6,8 @@ The optimization window has three steps:
 
 1. **Merge** – Shows a list of duplicate packages.
 2. **Versions** – Shows conflicting package versions. For each, you can choose:
-    - **_Keep Latest (Disable)**_ – Disables all older versions, keeps the newest active.
-    - **_Keep Latest (DELETE)**_ – Permanently deletes older versions.
+    - **_Keep Latest (Disable)_** – Disables all older versions, keeps the newest active.
+    - **_Keep Latest (DELETE)_** – Permanently deletes older versions.
     - **_Manual Selection_** – Pick exactly which version to keep.
     - **_Do nothing_** – Skip version optimisation for that package.
 3. **Review** – Summary of the changes, estimated space saved, and a final confirmation button.
