@@ -20,7 +20,7 @@ Mobile browser view:
 - **From the same computer**: open a browser and go to `http://localhost:18888/`
 - **From another device on your network**: replace `localhost` with your computer’s IPv4 address, for example `http://192.168.100.58:18888/`
 
-> To find your IPv4 address, run `ipconfig` (Windows) or `ifconfig` (macOS/Linux). See [[this guide](https://www.geeksforgeeks.org/techtips/use-ipconfig-to-view-network-information/)](https://www.geeksforgeeks.org/techtips/use-ipconfig-to-view-network-information/) for details.
+> To find your IPv4 address, run `ipconfig` (Windows) or `ifconfig` (macOS/Linux). See [this guide](https://www.geeksforgeeks.org/techtips/use-ipconfig-to-view-network-information/) for details.
 
 ## Security
 
