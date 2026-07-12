@@ -1,4 +1,4 @@
-You can move or copy a package from one library to another, including its dependencies.
+You can copy a package from one library to another, including its dependencies.
 
 Right‑click a package and choose **Install to Library**. A modal appears:
 
